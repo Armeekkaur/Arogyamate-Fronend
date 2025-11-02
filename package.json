@@ -1,0 +1,46 @@
+{
+  "name": "arogyamate-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@fontsource/poppins": "^5.2.7",
+    "@headlessui/react": "^2.2.9",
+    "@heroicons/react": "^2.2.0",
+    "axios": "1.x",
+    "framer-motion": "^12.23.24",
+    "howler": "2.2.3",
+    "i18next": "22.x",
+    "idb-keyval": "6.1.0",
+    "localforage": "1.10.0",
+    "qrcode.react": "^3.1.0",
+    "react": "18.x",
+    "react-dom": "18.x",
+    "react-i18next": "12.x",
+    "react-router-dom": "6.x",
+    "react-scripts": "^5.0.1",
+    "tesseract.js": "2.1.5",
+    "workbox-window": "6.5.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "serve": "serve -s build"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.16"
+  }
+}

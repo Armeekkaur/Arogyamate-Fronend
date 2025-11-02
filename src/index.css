@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom global styles (optional) */
+body {
+  @apply bg-secondary text-gray-800;
+  font-family: 'Poppins', sans-serif;
+}
